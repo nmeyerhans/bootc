@@ -1,1 +1,2 @@
 makefile-use-bash.patch
+use-bash-in-tests.patch
