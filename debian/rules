@@ -20,7 +20,10 @@ export PKG_CONFIG_PATH=/usr/lib/x86_64-linux-gnu/pkgconfig
 	dh $@
 
 override_dh_auto_build:
-	cargo build --release
+	cargo build --release --bins
+
+override_dh_auto_test:
+	cargo test
 
 execute_after_dh_auto_clean:
 	-rm -rf target
