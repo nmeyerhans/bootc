@@ -1,3 +1,9 @@
+bootc (1.8.0+composefs-backend+1-3) unstable; urgency=medium
+
+  * Actually enable the composefs backend
+
+ -- Noah Meyerhans <noahm@debian.org>  Fri, 12 Sep 2025 18:29:43 -0400
+
 bootc (1.8.0+composefs-backend+1-2) unstable; urgency=medium
 
   * Install bootc-initramfs-setup
