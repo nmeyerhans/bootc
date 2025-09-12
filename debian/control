@@ -112,6 +112,7 @@ Build-Depends:
  librust-xshell-0.2+default-dev (>= 0.2.6-~~) <!upstream-cargo>,
  librust-zstd-0.13+default-dev (>= 0.13.1-~~) <!upstream-cargo>,
  librust-zstd-0.13+pkg-config-dev (>= 0.13.1-~~) <!upstream-cargo>,
+ ostree <!nocheck>
 Standards-Version: 4.7.2
 Homepage: https://github.com/bootc-dev/bootc
 #Vcs-Browser: https://salsa.debian.org/debian/bootc
