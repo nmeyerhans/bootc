@@ -1,0 +1,1 @@
+target/release/bootc-initramfs-setup usr/bin
