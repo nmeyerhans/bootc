@@ -20,7 +20,7 @@ export PKG_CONFIG_PATH=/usr/lib/x86_64-linux-gnu/pkgconfig
 	dh $@
 
 override_dh_auto_build:
-	cargo build --release --bins --features composefs-backend
+	CARGO_FEATURES=composefs-backend make all
 
 execute_after_dh_auto_clean:
 	-rm -rf target
