@@ -16,6 +16,7 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
  libostree-dev,
+ go-md2man,
  rustup <upstream-cargo>,
  cargo <!upstream-cargo>,
  libstd-rust-dev <!upstream-cargo>,
