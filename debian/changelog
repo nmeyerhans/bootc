@@ -1,3 +1,10 @@
+bootc (1.9.0+composefs-0~1) unstable; urgency=medium
+
+  * New upstream version based on 19e82be84 ("Merge pull request #1444
+    from bootc-dev/composefs-backend")
+
+ -- Noah Meyerhans <noahm@debian.org>  Wed, 17 Sep 2025 15:50:00 -0400
+
 bootc (1.7.1-1) UNRELEASED; urgency=medium
 
   * Initial release. (Closes: #nnnn)  <nnnn is the bug number of your ITP>
