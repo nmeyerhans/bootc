@@ -1,0 +1,31 @@
+Index: bootc/crates/utils/src/command.rs
+===================================================================
+--- bootc.orig/crates/utils/src/command.rs
++++ bootc/crates/utils/src/command.rs
+@@ -239,7 +239,7 @@ mod tests {
+         assert!(Command::new("false").run_inherited().is_err());
+ 
+         // Test that stderr is not captured (just check error format)
+-        let e = Command::new("/bin/sh")
++        let e = Command::new("/usr/bin/bash")
+             .args(["-c", "echo should-not-be-captured 1>&2; exit 1"])
+             .run_inherited()
+             .err()
+@@ -258,7 +258,7 @@ mod tests {
+         assert!(Command::new("false").run_capture_stderr().is_err());
+ 
+         // Verify we capture stderr
+-        let e = Command::new("/bin/sh")
++        let e = Command::new("/usr/bin/bash")
+             .args(["-c", "echo expected-this-oops-message 1>&2; exit 1"])
+             .run_capture_stderr()
+             .err()
+@@ -269,7 +269,7 @@ mod tests {
+         );
+ 
+         // Ignoring invalid UTF-8
+-        let e = Command::new("/bin/sh")
++        let e = Command::new("/usr/bin/bash")
+             .args([
+                 "-c",
+                 r"echo -e 'expected\xf5\x80\x80\x80\x80-foo\xc0bar\xc0\xc0' 1>&2; exit 1",
