@@ -1,3 +1,9 @@
+bootc (1.9.0+composefs-0~2) unstable; urgency=medium
+
+  * install bootc-initramfs-setup
+
+ -- Noah Meyerhans <noahm@debian.org>  Wed, 17 Sep 2025 16:51:05 -0400
+
 bootc (1.9.0+composefs-0~1) unstable; urgency=medium
 
   * New upstream version based on 19e82be84 ("Merge pull request #1444
