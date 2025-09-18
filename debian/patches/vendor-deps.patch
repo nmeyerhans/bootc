@@ -1,0 +1,17 @@
+Index: bootc/.cargo/config.toml
+===================================================================
+--- bootc.orig/.cargo/config.toml
++++ bootc/.cargo/config.toml
+@@ -1,2 +1,12 @@
+ [alias]
+ xtask = "run --package xtask --"
++[source.crates-io]
++replace-with = "vendored-sources"
++
++[source."git+https://github.com/containers/composefs-rs?rev=82e211ee3e5c8e2b7b3bc00b40b828133633c41b"]
++git = "https://github.com/containers/composefs-rs"
++rev = "82e211ee3e5c8e2b7b3bc00b40b828133633c41b"
++replace-with = "vendored-sources"
++
++[source.vendored-sources]
++directory = "vendor"
