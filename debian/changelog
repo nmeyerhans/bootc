@@ -1,3 +1,9 @@
+bootc (1.9.0+composefs+vendor-0~2) unstable; urgency=medium
+
+  * install dracut files
+
+ -- Noah Meyerhans <noahm@debian.org>  Fri, 19 Sep 2025 12:14:03 -0400
+
 bootc (1.9.0+composefs+vendor-0~1) unstable; urgency=medium
 
   * Use vendored dependencies
