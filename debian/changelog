@@ -1,3 +1,9 @@
+bootc (1.9.0+vendor-0~1) UNRELEASED; urgency=medium
+
+  * New upstream release based on the v1.9.0 tag
+
+ -- Noah Meyerhans <noahm@debian.org>  Fri, 10 Oct 2025 20:58:41 -0400
+
 bootc (1.9.0+composefs+vendor-0~2) unstable; urgency=medium
 
   * install dracut files
