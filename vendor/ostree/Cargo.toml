@@ -13,7 +13,7 @@
 edition = "2021"
 rust-version = "1.77.0"
 name = "ostree"
-version = "0.20.4"
+version = "0.20.5"
 authors = ["Felix Krull"]
 build = false
 include = [
