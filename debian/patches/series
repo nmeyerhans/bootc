@@ -1,4 +1,3 @@
 makefile-use-bash.patch
 use-bash-in-tests.patch
-0001-Allow-dead-code-in-a-couple-of-places-to-fix-build-e.patch
 vendor-deps.patch

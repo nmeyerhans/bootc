@@ -2,7 +2,8 @@ Index: bootc/Makefile
 ===================================================================
 --- bootc.orig/Makefile
 +++ bootc/Makefile
-@@ -1,5 +1,7 @@
+@@ -17,6 +17,8 @@
+ 
  prefix ?= /usr
  
 +SHELL=/usr/bin/bash
